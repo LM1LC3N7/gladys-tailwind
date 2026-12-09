@@ -9,7 +9,7 @@ without the Tailwind cloud.
 > `gotailwind` library (the one of the Home Assistant integration) and tested
 > against simulated controllers only. Feedback welcome.
 >
-> Unofficial integration, not affiliated with Tailwind.
+> Tailwind and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Tailwind and is not endorsed or sponsored by it.
 
 ## What you need
 

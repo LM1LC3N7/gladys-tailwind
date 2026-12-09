@@ -10,7 +10,7 @@ sans le cloud Tailwind.
 > Assistant) et testée seulement contre des contrôleurs simulés. Vos retours
 > sont les bienvenus.
 >
-> Intégration non officielle, sans lien avec Tailwind.
+> Tailwind et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Tailwind ni approuvée par Tailwind.
 
 ## Ce qu'il faut
 

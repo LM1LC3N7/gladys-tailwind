@@ -185,3 +185,4 @@ up to date at the end of every milestone.
   (`Object.hasOwn`), at most 8 door entries looked at, every value checked;
   texts stripped of control characters and cut.
 - No Bluetooth, no cloud call, no discovery by network capture.
+- Official logo (rule of Louis 2026-12-05): not found. https://gotailwind.com answers 403 (page blocked = unreadable), no logo. Owner not readable: 'their respective owner'.

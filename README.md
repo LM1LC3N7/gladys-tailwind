@@ -4,7 +4,7 @@
 **Tailwind** garage door controllers (iQ3, Light), on the local network: the
 state of each garage door, Open and Close buttons, and the brightness of the
 status LED, through the local API of the controller, without the Tailwind
-cloud. Unofficial, not affiliated with Tailwind.
+cloud. Tailwind and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Tailwind and is not endorsed or sponsored by it.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
@@ -76,8 +76,7 @@ real handlers against the SDK's fake Gladys.
   [LM1LC3N7/gladys-opengarage](https://github.com/LM1LC3N7/gladys-opengarage)
   (same author, Apache-2.0).
 
-Tailwind is a trademark of its owner, used here only to name the compatible
-products.
+Tailwind and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Tailwind and is not endorsed or sponsored by it.
 
 ## Releasing
 

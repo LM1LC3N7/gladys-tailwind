@@ -45,3 +45,7 @@ through gladys-mystrom, gladys-blebox and gladys-opengarage),
 `src/tailwind/http.js` (adapted from gladys-opengarage and gladys-blebox) and
 `scripts/cover.mjs` come from integrations of the same author, under the
 Apache License 2.0 of this repository.
+
+## Trademarks
+
+Tailwind and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Tailwind and is not endorsed or sponsored by it.
