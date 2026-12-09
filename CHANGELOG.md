@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice: Tailwind and its logo are trademarks of their respective owner (no logo on the cover: the official site refuses automated reads)
@@ -63,6 +65,7 @@ the notes of the version's GitHub Release.
 - "Check the controllers" action; reachability on the transport badge; states
   within the Gladys rate limit.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-tailwind/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-tailwind/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-tailwind/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-tailwind/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-tailwind/releases/tag/v0.1.1
